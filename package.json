@@ -1,0 +1,15 @@
+{
+  "name": "wordpress-init",
+  "version": "1.0.0",
+  "description": "This is a wordpress project starter",
+  "main": "index.js",
+  "scripts": {
+    "tailwatch": "npx @tailwindcss/cli -i ./app/style.css -o ./app/style.min.css --watch --minify"
+  },
+  "author": "Ayoub Benabid",
+  "license": "ISC",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.11",
+    "tailwindcss": "^4.1.11"
+  }
+}
