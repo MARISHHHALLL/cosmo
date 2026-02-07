@@ -4,12 +4,15 @@
   "description": "This is a wordpress project starter",
   "main": "index.js",
   "scripts": {
-    "tailwatch": "npx @tailwindcss/cli -i ./app/style.css -o ./app/style.min.css --watch --minify"
+    "tailwatch": "npx @tailwindcss/cli -i ./app/style.css -o ./app/style.min.css --watch --minify",
+    "sass:build": "sass app/sass/style.scss app/css/style.css --load-path=app/sass",
+    "sass:watch": "sass app/sass/style.scss app/css/style.css --load-path=app/sass --watch"
   },
   "author": "Ayoub Benabid",
   "license": "ISC",
   "devDependencies": {
     "@tailwindcss/cli": "^4.1.11",
+    "sass": "^1.69.0",
     "tailwindcss": "^4.1.11"
   }
 }

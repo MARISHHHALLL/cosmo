@@ -1,0 +1,200 @@
+/* ----------------------------------------------------
+   Cosmo Churgie - Project colors (override)
+   Principale = #030335 | Secondaire = #3391d5 | Tertiaire = #d61217
+---------------------------------------------------- */
+:root {
+  --ltn__primary-color: #030335;
+  --ltn__primary-color-2: #020224;
+  --ltn__primary-color-3: #0a0a4a;
+  --ltn__secondary-color: #3391d5;
+  --ltn__secondary-color-2: #2a7ab8;
+  --ltn__secondary-color-3: #5aa8e8;
+  --ltn__tertiary-color: #d61217;
+  --ltn__tertiary-color-2: #b00e12;
+  --ltn__tertiary-color-3: #e6393d;
+  --ltn__heading-color: #030335;
+  --section-bg-2: #030335;
+  --section-bg-6: #030335;
+  --section-bg-7: #0a0a4a;
+  --border-color-2: #030335;
+  --border-color-4: #d61217;
+  --border-color-5: #b00e12;
+  --border-color-6: #030335;
+  --gradient-color-2: linear-gradient(
+    to top,
+    rgba(3, 3, 53, 0) 0%,
+    rgba(3, 3, 53, 1) 90%
+  );
+  --gradient-color-3: linear-gradient(
+    to bottom,
+    rgba(3, 3, 53, 0) 0%,
+    rgba(3, 3, 53, 1) 90%
+  );
+  --ltn__box-shadow-1: 0 16px 32px 0 rgba(3, 3, 53, 0.15);
+  --primary-font: "Built Titling", "Helvetica Neue", Arial, sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--primary-font) !important;
+}
+
+/* ----------------------------------------------------
+   Cosmo Churgie - Header menu (Mon compte / Panier + nav)
+---------------------------------------------------- */
+/* Top bar: Mon compte & Panier */
+.ltn__header-top-area .cosmo-account-cart ul {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: flex-end;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.ltn__header-top-area .cosmo-top-link {
+  display: inline-block;
+  padding: 0.4rem 0.9rem;
+  background-color: #ffffff;
+  color: #030335;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 2px;
+  transition:
+    background-color 0.2s,
+    color 0.2s;
+}
+.ltn__header-top-area .cosmo-top-link:hover {
+  background-color: #3391d5;
+  color: #fff;
+}
+
+/* Header icons: search, menu, cart */
+.cosmo-header-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+}
+.cosmo-icon {
+  width: 100%;
+  height: 100%;
+  display: block;
+  color: inherit;
+}
+.cosmo-inline-icon {
+  width: 16px;
+  height: 16px;
+  display: inline-block;
+  vertical-align: -2px;
+  margin-right: 6px;
+  color: currentColor;
+}
+.ltn__header-options-2 .header-search-1,
+.ltn__header-options-2 .mini-cart-icon a,
+.ltn__header-options-2 .mobile-menu-toggle > a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.header-search-1 .search-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  width: 100%;
+  position: relative;
+}
+.header-search-1 .search-icon .for-search-show,
+.header-search-1 .search-icon .for-search-close {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  margin: 0 auto;
+}
+
+/* Header: center nav links */
+.ltn__header-middle-area .header-menu-column {
+  text-align: center;
+}
+.ltn__header-middle-area .cosmo-main-menu > ul {
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem 1.5rem;
+}
+
+/* Main nav: Spécialités médicales & Dispositifs médicaux = same style as other links (no button bg) */
+.cosmo-main-menu .cosmo-menu-highlight > a {
+  background-color: transparent;
+  color: inherit;
+  padding: 0;
+}
+.cosmo-main-menu .cosmo-menu-highlight:hover > a,
+.cosmo-main-menu .cosmo-menu-highlight.ltn__active > a {
+  background-color: transparent;
+  color: var(--ltn__secondary-color);
+}
+.cosmo-main-menu .cosmo-menu-highlight .sub-menu {
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+}
+.cosmo-main-menu .cosmo-menu-highlight .sub-menu li a:hover {
+  color: #3391d5;
+}
+
+/* Feature section: icon size (Pourquoi choisir...) */
+.ltn__feature-area .ltn__feature-item-8 .ltn__feature-icon img {
+  width: 400px;
+  height: 400px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+}
+
+/* ----------------------------------------------------
+   Cosmo Churgie - Hero section: readable text on background image
+---------------------------------------------------- */
+/* .ltn__slider-area .ltn__slide-item-2.bg-overlay-black-60::before {
+  background: rgba(0, 0, 0, 0.65);
+} */
+.ltn__slider-area .ltn__slide-item-2 .slide-item-info-inner {
+  padding: 1.5rem 2rem;
+  /* background: rgba(3, 3, 53, 0.5); */
+  border-radius: 8px;
+  max-width: 42rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+.ltn__slider-area .ltn__slide-item-2 .slide-sub-title {
+  color: #fff !important;
+  text-shadow:
+    0 1px 3px rgba(0, 0, 0, 0.9),
+    0 2px 8px rgba(0, 0, 0, 0.7);
+}
+.ltn__slider-area .ltn__slide-item-2 .slide-sub-title span {
+  color: #b8d4f0 !important;
+}
+.ltn__slider-area .ltn__slide-item-2 .slide-title {
+  color: #fff !important;
+  text-shadow:
+    0 1px 4px rgba(0, 0, 0, 0.9),
+    0 2px 12px rgba(0, 0, 0, 0.8),
+    0 4px 24px rgba(0, 0, 0, 0.6);
+}
+.ltn__slider-area .ltn__slide-item-2 .slide-brief,
+.ltn__slider-area .ltn__slide-item-2 .slide-brief p {
+  color: #f0f4f8 !important;
+  text-shadow:
+    0 1px 2px rgba(0, 0, 0, 0.9),
+    0 2px 6px rgba(0, 0, 0, 0.7);
+}
+.ltn__slider-area .ltn__slide-item-2 .slide-brief {
+  border-left: none;
+  padding-left: 0;
+}
